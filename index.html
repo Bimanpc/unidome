@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Security Dome | Intelligent Firewall</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg: #0b0f1a;
+            --card: #12182b;
+            --accent: #00f5ff;
+            --danger: #ff4d4d;
+            --success: #00ff9c;
+            --text: #e8ecf1;
+            --muted: #9aa4b2;
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: "Segoe UI", system-ui, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: radial-gradient(circle at top, #10172e, var(--bg));
+            color: var(--text);
+        }
+
+        header {
+            padding: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1c2340;
+        }
+
+        header h1 {
+            font-size: 1.4rem;
+            color: var(--accent);
+        }
+
+        header span {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero h2 {
+            font-size: 2.4rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .dome {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(0,245,255,0.15);
+        }
+
+        .dome svg {
+            width: 100%;
+            max-width: 320px;
+        }
+
+        .status {
+            margin-top: 16px;
+            color: var(--success);
+            font-weight: bold;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid #1c2340;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            color: var(--accent);
+        }
+
+        .metric {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            border-top: 1px solid #1c2340;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AI Security Dome</h1>
+    <span>Autonomous Firewall Defense</span>
+</header>
+
+<main>
+    <section class="hero">
+        <div>
+            <h2>Intelligent Firewall Protection</h2>
+            <p>
+                The AI Security Dome provides real-time, self-learning firewall
+                protection against malware, intrusion attempts, DDoS attacks,
+                and zero-day threats. Powered by behavioral analysis and anomaly detection.
+            </p>
+        </div>
+
+        <div class="dome">
+            <!-- Security Dome SVG -->
+            <svg viewBox="0 0 200 120">
+                <defs>
+                    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.8"/>
+                        <stop offset="100%" stop-color="#00f5ff" stop-opacity="0.1"/>
+                    </linearGradient>
+                </defs>
+                <path d="M20 100 A80 80 0 0 1 180 100"
+                      fill="url(#glow)"
+                      stroke="#00f5ff"
+                      stroke-width="3"/>
+                <circle cx="100" cy="100" r="4" fill="#00ff9c"/>
+            </svg>
+
+            <div class="status">🟢 Firewall Status: SECURE</div>
+        </div>
+    </section>
+
+    <section class="grid">
+        <div class="card">
+            <h3>Threats Blocked</h3>
+            <div class="metric">12,847</div>
+            <p class="muted">Last 24 hours</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Confidence</h3>
+            <div class="metric">99.3%</div>
+            <p class="muted">Detection accuracy</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Connections</h3>
+            <div class="metric">3,421</div>
+            <p class="muted">Monitored in real time</p>
+        </div>
+
+        <div class="card">
+            <h3>Critical Alerts</h3>
+            <div class="metric" style="color: var(--danger);">0</div>
+            <p class="muted">System stable</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    © 2026 AI Security Dome · Ethical Firewall Architecture · Zero Trust Ready
+</footer>
+
+</body>
+</html>
